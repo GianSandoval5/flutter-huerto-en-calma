@@ -1,0 +1,11 @@
+[
+  {
+    "id":"demo-albahaca","name":"Albahaca del balcón","location":"Balcón con luz de mañana","plantedAt":"2026-10-18",
+    "routines":[
+      {"id":"water","name":"Revisar riego","kind":"watering","intervalDays":2,"lastDoneAt":"2026-11-26T13:00:00.000Z","enabled":true,"requiresMoistureCheck":true},
+      {"id":"feed","name":"Nutrición suave","kind":"feeding","intervalDays":21,"lastDoneAt":"2026-11-12T13:00:00.000Z","enabled":true,"requiresMoistureCheck":false}
+    ],
+    "logs":[{"id":"log-demo","at":"2026-11-26T13:00:00.000Z","routineId":"water","routineName":"Revisar riego","kind":"watering","outcome":"completed","soilState":"dry","note":"Dato sintético: sustrato seco al tacto."}]
+  },
+  {"id":"demo-suculenta","name":"Suculenta demo","location":"Escritorio iluminado","plantedAt":"2026-09-05","routines":[],"logs":[]}
+]

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "framework": "flutter",
+    "repo_name": "flutter-huerto-en-calma",
+    "app_name": "huerto_en_calma",
+    "project_dir": "projects/huerto-en-calma",
+    "description": "Organizador de cuidados de plantas con observaci\u00f3n de humedad, Flutter y MobileLab SQLite."
+  },
+  "source_sha": "71e29a5a2e300dfb4441ff3ffc0c2ba4469ef63a",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/46009224882",
+  "sdk": {
+    "frameworkVersion": "3.50.1",
+    "channel": "stable",
+    "repositoryUrl": "https://github.com/flutter/flutter.git",
+    "frameworkRevision": "ae9b586f34a8443573f82ef57c3bf914a908cbf7",
+    "frameworkCommitDate": "2026-11-18 17:01:07 -0800",
+    "engineRevision": "4d35714800b9266b6693a58e1225ecd7e9e45ed7",
+    "engineCommitDate": "2026-11-18 01:50:07.000Z",
+    "engineContentHash": "51379e6df48ea8ee7205623b90fe66491cad8df3",
+    "engineBuildDate": "2026-11-17 23:29:07.499",
+    "dartSdkVersion": "3.14.0",
+    "devToolsVersion": "2.61.0",
+    "flutterVersion": "3.50.1",
+    "flutterRoot": "/opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter"
+  },
+  "tests_passed": 17,
+  "coverage_lines": {
+    "hit": 450,
+    "found": 586
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "android-debug-apk",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "OSV",
+    "hosted_packages_checked": 31,
+    "vulnerabilities": []
+  },
+  "source_digest": "b8d0c5512c871e47e953f959fb0a4c20779ce8df3634a833a7c598d41358c871"
+}
